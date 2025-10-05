@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-4lx98m#m448og91blz@=xll9x)#c0&wc@)bbg5v*5a7ie)lb6%
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['recifigital.com.br', 'www.recifigital.com.br']
 
 # Application definition
 
